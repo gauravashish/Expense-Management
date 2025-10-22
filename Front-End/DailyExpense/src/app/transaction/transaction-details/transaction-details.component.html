@@ -1,0 +1,48 @@
+<mat-form-field>
+  <mat-label>Filter</mat-label>
+  <input (keyup)="applyFilter($event.target.value)" matInput placeholder="Filter">
+</mat-form-field>
+
+<div class="mat-elevation-z8">
+    <mat-table [dataSource]="dataSource" matSort>
+        <!-- Expense Date Column -->
+        <ng-container matColumnDef="ExpenseDate">
+          <mat-header-cell *matHeaderCellDef mat-sort-header> Expense Date </mat-header-cell>
+          <mat-cell *matCellDef="let element">
+              {{element.ExpenseDate | date: 'dd-MMM-yyyy'}} 
+          </mat-cell>
+        </ng-container>
+     
+
+        <!-- Header Description Column -->
+        <ng-container matColumnDef="Header_Desc">
+          <mat-header-cell *matHeaderCellDef mat-sort-header > Header </mat-header-cell>
+          <mat-cell *matCellDef="let element"> {{element.Header_Desc}} </mat-cell>
+        </ng-container>
+      
+        <!-- SubHeader Column -->
+        <ng-container matColumnDef="SubHeader_Desc">
+          <mat-header-cell *matHeaderCellDef mat-sort-header> SubHeader </mat-header-cell>
+          <mat-cell *matCellDef="let element"> {{element.SubHeader_Desc}} </mat-cell>
+        </ng-container>
+      
+        <!-- Amount Column -->
+        <ng-container matColumnDef="amount">
+          <mat-header-cell *matHeaderCellDef mat-sort-header> Amount </mat-header-cell>
+          <mat-cell *matCellDef="let element"> {{element.amount}} </mat-cell>
+        </ng-container>
+        <!-- Action Column -->
+        <ng-container matColumnDef="action">
+          <mat-header-cell *matHeaderCellDef > Action </mat-header-cell>
+          <mat-cell *matCellDef="let element"> 
+              <mat-icon (click)="openDialog(element.TranID)" >edit</mat-icon>
+              <mat-icon (click)="onDelete(element)" (click)="openSnackBar('Record Deleted','Dismiss')">delete</mat-icon></mat-cell>
+        </ng-container>
+        
+        <mat-header-row *matHeaderRowDef="displayedColumns"></mat-header-row>
+        <mat-row *matRowDef="let row; columns: displayedColumns;"></mat-row>
+    </mat-table>
+    <mat-paginator
+      [pageSizeOptions]="[5, 10, 15,20]" showFirstLastButtons>
+    </mat-paginator>
+</div>

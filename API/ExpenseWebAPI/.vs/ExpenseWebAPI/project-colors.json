@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "a98d06f9-483f-4a20-948e-fb675bb3445d": {
+      "ProjectGuid": "a98d06f9-483f-4a20-948e-fb675bb3445d",
+      "DisplayName": "ExpenseWebAPI",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}

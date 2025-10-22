@@ -1,0 +1,19 @@
+# Common Exclusions
+# -----------------
+.DS_Store
+
+# .NET (API) Exclusions
+# -----------------
+# Folders that hold build output and temporary files
+**/[Bb]in/
+**/[Oo]bj/
+.vs/
+*.user
+*.suo
+
+# Angular/Node (Frontend) Exclusions
+# ------------------
+# The giant node_modules folder and build output
+Frontend/node_modules
+Frontend/dist
+.angular/cache

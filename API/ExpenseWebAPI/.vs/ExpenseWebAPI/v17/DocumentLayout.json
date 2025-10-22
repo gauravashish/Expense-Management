@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNetApplication\\ExpenseWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D06F9-483F-4A20-948E-FB675BB3445D}|ExpenseWebAPI\\ExpenseWebAPI.csproj|d:\\dotnetapplication\\expensewebapi\\expensewebapi\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A98D06F9-483F-4A20-948E-FB675BB3445D}|ExpenseWebAPI\\ExpenseWebAPI.csproj|solutionrelative:expensewebapi\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D06F9-483F-4A20-948E-FB675BB3445D}|ExpenseWebAPI\\ExpenseWebAPI.csproj|D:\\DotNetApplication\\ExpenseWebAPI\\expensewebapi\\models\\expheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D06F9-483F-4A20-948E-FB675BB3445D}|ExpenseWebAPI\\ExpenseWebAPI.csproj|solutionrelative:expensewebapi\\models\\expheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D06F9-483F-4A20-948E-FB675BB3445D}|ExpenseWebAPI\\ExpenseWebAPI.csproj|D:\\DotNetApplication\\ExpenseWebAPI\\expensewebapi\\controllers\\expheadercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D06F9-483F-4A20-948E-FB675BB3445D}|ExpenseWebAPI\\ExpenseWebAPI.csproj|solutionrelative:expensewebapi\\controllers\\expheadercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D06F9-483F-4A20-948E-FB675BB3445D}|ExpenseWebAPI\\ExpenseWebAPI.csproj|D:\\DotNetApplication\\ExpenseWebAPI\\expensewebapi\\models\\expensedetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D06F9-483F-4A20-948E-FB675BB3445D}|ExpenseWebAPI\\ExpenseWebAPI.csproj|solutionrelative:expensewebapi\\models\\expensedetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExpHeader.cs",
+              "DocumentMoniker": "D:\\DotNetApplication\\ExpenseWebAPI\\ExpenseWebAPI\\Models\\ExpHeader.cs",
+              "RelativeDocumentMoniker": "ExpenseWebAPI\\Models\\ExpHeader.cs",
+              "ToolTip": "D:\\DotNetApplication\\ExpenseWebAPI\\ExpenseWebAPI\\Models\\ExpHeader.cs",
+              "RelativeToolTip": "ExpenseWebAPI\\Models\\ExpHeader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T19:05:42.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExpHeaderController.cs",
+              "DocumentMoniker": "D:\\DotNetApplication\\ExpenseWebAPI\\ExpenseWebAPI\\Controllers\\ExpHeaderController.cs",
+              "RelativeDocumentMoniker": "ExpenseWebAPI\\Controllers\\ExpHeaderController.cs",
+              "ToolTip": "D:\\DotNetApplication\\ExpenseWebAPI\\ExpenseWebAPI\\Controllers\\ExpHeaderController.cs",
+              "RelativeToolTip": "ExpenseWebAPI\\Controllers\\ExpHeaderController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwBwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T07:09:25.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\DotNetApplication\\ExpenseWebAPI\\ExpenseWebAPI\\Web.config",
+              "RelativeDocumentMoniker": "ExpenseWebAPI\\Web.config",
+              "ToolTip": "D:\\DotNetApplication\\ExpenseWebAPI\\ExpenseWebAPI\\Web.config",
+              "RelativeToolTip": "ExpenseWebAPI\\Web.config",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAA0AAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-04-20T09:32:46.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExpenseDetails.cs",
+              "DocumentMoniker": "D:\\DotNetApplication\\ExpenseWebAPI\\ExpenseWebAPI\\Models\\ExpenseDetails.cs",
+              "RelativeDocumentMoniker": "ExpenseWebAPI\\Models\\ExpenseDetails.cs",
+              "ToolTip": "D:\\DotNetApplication\\ExpenseWebAPI\\ExpenseWebAPI\\Models\\ExpenseDetails.cs",
+              "RelativeToolTip": "ExpenseWebAPI\\Models\\ExpenseDetails.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-20T09:32:39.358Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
